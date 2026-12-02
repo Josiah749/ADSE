@@ -1,0 +1,66 @@
+{
+    "store": "TechGear Online",
+    "currency": "USD",
+    "orders": [
+        {
+            "order_id": "ORD-101",
+            "customer": {
+                "name": "Alice Smith",
+                "vip": true
+            },
+            "status": "completed",
+            "items": [
+                {
+                    "sku": "KB-01",
+                    "name": "Mechanical Keyboard",
+                    "price": 120.00,
+                    "qty": 1
+                },
+                {
+                    "sku": "MS-04",
+                    "name": "Wireless Mouse",
+                    "price": 45.50,
+                    "qty": 2
+                }
+            ]
+        },
+        {
+            "order_id": "ORD-102",
+            "customer": {
+                "name": "Bob Jones",
+                "vip": false
+            },
+            "status": "cancelled",
+            "items": [
+                {
+                    "sku": "MN-09",
+                    "name": "27-inch Monitor",
+                    "price": 300.00,
+                    "qty": 1
+                }
+            ]
+        },
+        {
+            "order_id": "ORD-103",
+            "customer": {
+                "name": "Charlie Brown",
+                "vip": true
+            },
+            "status": "completed",
+            "items": [
+                {
+                    "sku": "KB-01",
+                    "name": "Mechanical Keyboard",
+                    "price": 120.00,
+                    "qty": 2
+                },
+                {
+                    "sku": "HD-12",
+                    "name": "External Hard Drive",
+                    "price": 80.00,
+                    "qty": 1
+                }
+            ]
+        }
+    ]
+}        
